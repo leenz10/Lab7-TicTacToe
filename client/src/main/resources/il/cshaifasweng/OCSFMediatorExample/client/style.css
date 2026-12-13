@@ -1,0 +1,77 @@
+/* Look of both screens */
+.screen {
+    -fx-background-color: #f4f6fb;
+    -fx-font-family: "Segoe UI", "Helvetica", "Arial", sans-serif;
+}
+
+.title {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1f3b73;
+}
+
+.subtitle {
+    -fx-text-fill: #5d6877;
+    -fx-text-alignment: center;
+}
+
+.field-label {
+    -fx-font-weight: bold;
+    -fx-text-fill: #34404f;
+}
+
+.error {
+    -fx-text-fill: #c62828;
+}
+
+.symbol {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #34404f;
+}
+
+.status {
+    -fx-font-size: 16px;
+    -fx-text-fill: #1f3b73;
+}
+
+/* the 9 squares */
+.cell {
+    -fx-min-width: 100px;
+    -fx-min-height: 100px;
+    -fx-font-size: 44px;
+    -fx-font-weight: bold;
+    -fx-background-color: white;
+    -fx-background-radius: 10;
+    -fx-border-color: #cfd8e3;
+    -fx-border-radius: 10;
+    -fx-cursor: hand;
+}
+
+/* keep taken squares readable even though they are disabled */
+.cell:disabled {
+    -fx-opacity: 1;
+}
+
+.x {
+    -fx-text-fill: #2f6fb0;
+}
+
+.o {
+    -fx-text-fill: #d84315;
+}
+
+/* the three winning squares */
+.win {
+    -fx-background-color: #fff3c4;
+    -fx-border-color: #f2b705;
+}
+
+.primary {
+    -fx-background-color: #2f6fb0;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-padding: 9 22 9 22;
+    -fx-cursor: hand;
+}
